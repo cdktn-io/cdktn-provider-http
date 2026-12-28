@@ -4,7 +4,9 @@
 
 ### HttpProvider <a name="HttpProvider" id="@cdktn/provider-http.provider.HttpProvider"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/http/3.6.3/docs http}.
+- *Implements:* constructs.IConstruct, constructs.IDependable
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/http/3.6.3/docs | http}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-http.provider.HttpProvider.Initializer"></a>
 
@@ -50,7 +52,7 @@ Must be unique amongst siblings in the same scope
 
 Alias name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/http/3.6.3/docs#alias HttpProvider#alias}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/http/3.6.3/docs#alias | HttpProvider#alias}
 
 ---
 
@@ -288,7 +290,7 @@ The construct id used in the generated config for the HttpProvider to import.
 
 The id of the existing HttpProvider that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/http/3.6.3/docs#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/http/3.6.3/docs#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -469,7 +471,7 @@ alias: str
 
 Alias name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/http/3.6.3/docs#alias HttpProvider#alias}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/http/3.6.3/docs#alias | HttpProvider#alias}
 
 ---
 
